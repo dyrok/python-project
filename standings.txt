@@ -1,0 +1,9 @@
+Rank	Team	Wins	Losses	Points
+1	Team A	4	3	8
+2	Team B	4	3	8
+3	Team D	3	0	6
+4	Team C	1	2	2
+5	Team E	1	1	2
+6	Team F	1	1	2
+7	Team G	0	2	0
+8	Team H	0	2	0
